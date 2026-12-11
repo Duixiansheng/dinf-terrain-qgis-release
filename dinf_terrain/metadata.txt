@@ -1,0 +1,14 @@
+[general]
+name=D∞ Terrain Workbench
+description=Tarboton D-infinity terrain routing with native and TauDEM-backed tools
+version=0.3.0
+qgisMinimumVersion=3.44
+author=Duixiansheng
+email=
+about=Provides native D-infinity direction, slope and in-domain contributing area. A separate tool runs the externally installed TauDEM engine for its specific catchment area and edge-contamination workflow.
+category=Raster
+experimental=True
+hasProcessingProvider=yes
+homepage=https://github.com/Duixiansheng/dinf-terrain-qgis
+repository=https://github.com/Duixiansheng/dinf-terrain-qgis
+tracker=https://github.com/Duixiansheng/dinf-terrain-qgis/issues
